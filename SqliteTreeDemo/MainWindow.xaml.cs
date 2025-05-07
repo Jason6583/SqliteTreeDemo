@@ -18,10 +18,6 @@ namespace SqliteTreeDemo
                !string.IsNullOrEmpty(node.Symbol) &&
                !string.IsNullOrEmpty(node.Timeframe))
             {
-                //var data = ((MainViewModel)DataContext)
-                //          .Repository
-                //          .QueryData(node.Platform, node.Symbol, node.Timeframe);
-                //KLineGrid.ItemsSource = data;
                 ((MainViewModel)DataContext).OnSelectionChanged(node);
             }
         }
