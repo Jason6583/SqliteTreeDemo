@@ -53,10 +53,10 @@ namespace SqliteTreeDemo.Services
             }
         }
         // 条件查询
-        public List<KLineData> QueryData(string account, string symbol, string period)
+        public List<KLineData> QueryData(string platform, string symbol, string period)
         {
             return _connection.Table<KLineData>()
-                .Where(x => x.Platform == account &&
+                .Where(x => x.Platform == platform &&
                            x.Symbol == symbol &&
                            x.Period == period)
                 .OrderByDescending(x => x.Time).ToList();
